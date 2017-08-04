@@ -1,0 +1,5 @@
+Welcome to the CurieNanoTest wiki!
+
+Curie nano works fine for a couple of hours after which it freezes for some reason i don't know.
+
+
